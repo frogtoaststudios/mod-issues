@@ -1,0 +1,28 @@
+name: "Idea"
+description: "A feature or a change you would like"
+labels:
+  - "idea"
+body:
+  -
+    type: "dropdown"
+    id: "mod"
+    attributes:
+      label: "Mod"
+      options:
+        - "Other / not listed"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "idea"
+    attributes:
+      label: "Your idea"
+      description: "What should the mod do?"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "why"
+    attributes:
+      label: "When would it help you?"
+      description: "The situation in game that made you want it."

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "bug",
+    "color": "d73a4a",
+    "description": "Something is broken"
+  },
+  {
+    "name": "idea",
+    "color": "8e7cf0",
+    "description": "A feature or change somebody wants"
+  },
+  {
+    "name": "needs-info",
+    "color": "fbca04",
+    "description": "Waiting for details from the reporter"
+  },
+  {
+    "name": "confirmed",
+    "color": "0e8a16",
+    "description": "Reproduced or accepted"
+  },
+  {
+    "name": "fixed-in-next",
+    "color": "1d76db",
+    "description": "Done, ships with the next version"
+  },
+  {
+    "name": "loader: NeoForge",
+    "color": "e8833a",
+    "description": "Happens on NeoForge"
+  },
+  {
+    "name": "loader: Fabric",
+    "color": "c9b79c",
+    "description": "Happens on Fabric"
+  }
+]

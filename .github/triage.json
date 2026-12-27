@@ -1,0 +1,8 @@
+{
+  "mods": {},
+  "loaders": {
+    "NeoForge": "loader: NeoForge",
+    "Fabric": "loader: Fabric"
+  },
+  "other": "Other / not listed"
+}

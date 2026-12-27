@@ -1,0 +1,72 @@
+name: "Bug report"
+description: "A crash, or something that does not work the way it should"
+labels:
+  - "bug"
+body:
+  -
+    type: "markdown"
+    attributes:
+      value: "Please update the mod first and check that the problem is not already reported. One bug per issue."
+  -
+    type: "dropdown"
+    id: "mod"
+    attributes:
+      label: "Mod"
+      options:
+        - "Other / not listed"
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "minecraft"
+    attributes:
+      label: "Minecraft version"
+      placeholder: "26.4"
+    validations:
+      required: true
+  -
+    type: "dropdown"
+    id: "loader"
+    attributes:
+      label: "Loader"
+      options:
+        - "NeoForge"
+        - "Fabric"
+    validations:
+      required: true
+  -
+    type: "input"
+    id: "version"
+    attributes:
+      label: "Mod version"
+      description: "It is in the file name of the jar."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "what"
+    attributes:
+      label: "What happened?"
+      description: "And what did you expect instead?"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "steps"
+    attributes:
+      label: "Steps to reproduce"
+      placeholder: "1. \n2. \n3. "
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "log"
+    attributes:
+      label: "Log"
+      description: "Upload logs/latest.log or the crash report to https://mclo.gs and paste the link, or drop the file here. Always add it for crashes."
+  -
+    type: "textarea"
+    id: "more"
+    attributes:
+      label: "Anything else?"
+      description: "Screenshots, modpack, other mods involved."
