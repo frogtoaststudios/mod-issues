@@ -25,13 +25,18 @@
     "description": "Done, ships with the next version"
   },
   {
+    "name": "loader: Fabric",
+    "color": "c9b79c",
+    "description": "Happens on Fabric"
+  },
+  {
     "name": "loader: NeoForge",
     "color": "e8833a",
     "description": "Happens on NeoForge"
   },
   {
-    "name": "loader: Fabric",
-    "color": "c9b79c",
-    "description": "Happens on Fabric"
+    "name": "loader: Forge",
+    "color": "5b6f95",
+    "description": "Happens on Forge"
   }
 ]

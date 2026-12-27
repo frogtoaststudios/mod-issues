@@ -30,8 +30,9 @@ body:
     attributes:
       label: "Loader"
       options:
-        - "NeoForge"
         - "Fabric"
+        - "NeoForge"
+        - "Forge"
     validations:
       required: true
   -
